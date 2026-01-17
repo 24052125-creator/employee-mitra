@@ -1,36 +1,75 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Employee Mitra 🤖
 
-## Getting Started
+**Employee Mitra** is an AI-powered enterprise assistant designed to boost workplace productivity. It combines agentic AI capabilities with essential team collaboration tools like scheduling, task management, and communication.
 
-First, run the development server:
+## 🚀 Features
+
+- **Employee Mitra AI Chat**: Intelligent workplace companion that can answer queries, analyze documents, and interact with enterprise data.
+- **Smart Scheduling**: Integration with a dashboard calendar to manage meetings and stay updated on team events.
+- **Community Chat**: A real-time discussion platform for team collaboration, solution sharing, and knowledge exchange.
+- **PDF Analysis**: Upload and analyze workplace documents (like Annual Reports) directly through the AI interface.
+- **Firewall Resilient**: Built-in fallback mechanisms to ensure service availability even in restricted corporate network environments.
+- **Secure Authentication**: Robust user login and registration system using NextAuth.
+
+## 🛠️ Technology Stack
+
+- **Frontend**: [Next.js](https://nextjs.org/) (App Router), [Tailwind CSS](https://tailwindcss.com/)
+- **Backend API**: Next.js Serverless Functions (Node.js runtime)
+- **Database**: [MongoDB](https://www.mongodb.com/) (Atlas)
+- **Real-time**: [Firebase](https://firebase.google.com/) (for Community Chat)
+- **Authentication**: [NextAuth.js](https://next-auth.js.org/)
+- **AI Integration**: Custom ML Model Proxy with Ngrok support
+
+## ⚙️ Setup & Installation
+
+### 1. Prerequisite
+- Node.js 18+ installed
+- MongoDB URI
+- Firebase Project credentials
+
+### 2. Environment Variables
+Create a `.env` file in the root directory and add the following:
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+# MongoDB
+MONGODB_URI=your_mongodb_uri
+
+# NextAuth
+AUTH_SECRET=your_nextauth_secret
+NEXTAUTH_URL=http://localhost:3000
+
+# Firebase
+NEXT_PUBLIC_FIREBASE_API_KEY=...
+NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN=...
+... (additional firebase vars)
+
+# ML Model Configuration
+ML_MODEL_URL=https://your-ngrok-url.ngrok-free.dev/chat
+ALLOW_INSECURE_SSL=true
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 3. Install Dependencies
+```bash
+npm install
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 4. Run Locally
+```bash
+npm run dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🧠 AI Connectivity & Firewall Bypass
 
-## Learn More
+Employee Mitra features a sophisticated proxy layer to handle external ML model connectivity. 
 
-To learn more about Next.js, take a look at the following resources:
+### Development with Ngrok
+If you are using Ngrok for the ML backend, ensure `ALLOW_INSECURE_SSL=true` is set in your `.env` to bypass certificate warnings during local development.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Corporate Firewall Support
+The system includes a **Keyword Fallback System**. If the corporate firewall (e.g., Fortinet, Zscaler) blocks the external AI core, the assistant will automatically switch to local intelligent responses for:
+- Yearly Reports
+- Meeting Scheduling
+- Leave/HR Queries
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📄 License
+This project is licensed under the MIT License.
