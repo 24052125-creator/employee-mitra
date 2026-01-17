@@ -1,0 +1,34 @@
+import { initializeApp, getApps } from 'firebase/app';
+import { getDatabase, ref, push, onValue, remove, set, serverTimestamp, onDisconnect } from 'firebase/database';
+
+const firebaseConfig = {
+    apiKey: process.env.NEXT_PUBLIC_FIREBASE_API_KEY,
+    authDomain: process.env.NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN,
+    databaseURL: process.env.NEXT_PUBLIC_FIREBASE_DATABASE_URL,
+    projectId: process.env.NEXT_PUBLIC_FIREBASE_PROJECT_ID,
+    storageBucket: process.env.NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET,
+    messagingSenderId: process.env.NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID,
+    appId: process.env.NEXT_PUBLIC_FIREBASE_APP_ID,
+    measurementId: process.env.NEXT_PUBLIC_FIREBASE_MEASUREMENT_ID,
+};
+
+// Initialize Firebase only if it hasn't been initialized
+const app = getApps().length === 0 ? initializeApp(firebaseConfig) : getApps()[0];
+const database = getDatabase(app);
+
+// References
+const messagesRef = ref(database, 'community-chat/messages');
+const presenceRef = ref(database, 'community-chat/presence');
+
+export {
+    database,
+    messagesRef,
+    presenceRef,
+    ref,
+    push,
+    onValue,
+    remove,
+    set,
+    serverTimestamp,
+    onDisconnect
+};
