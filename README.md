@@ -1,14 +1,14 @@
-# Employee Mitra 🤖
+# Employee Mitra 
 
 **Employee Mitra** is an AI-powered enterprise assistant designed to boost workplace productivity. It combines agentic AI capabilities with essential team collaboration tools like scheduling, task management, and communication.
 
-## 🚀 Features
+##  Features
 
 - **Employee Mitra AI Chat**: Intelligent workplace companion that can answer queries, analyze documents, and interact with enterprise data.
 - **Community Chat**: A real-time discussion platform for team collaboration, solution sharing, and knowledge exchange.
 - **Secure Authentication**: Robust user login and registration system using NextAuth.
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 - **Frontend**: [Next.js](https://nextjs.org/) (App Router), [Tailwind CSS](https://tailwindcss.com/)
 - **Backend API**: Next.js Serverless Functions (Node.js runtime)
@@ -17,7 +17,7 @@
 - **Authentication**: [NextAuth.js](https://next-auth.js.org/)
 - **AI Integration**: Custom ML Model Proxy with Ngrok support
 
-## ⚙️ Setup & Installation
+##  Setup & Installation
 
 ### 1. Prerequisite
 - Node.js 18+ installed
@@ -55,7 +55,7 @@ npm install
 npm run dev
 ```
 
-## 🧠 AI Connectivity & Firewall Bypass
+##  AI Connectivity & Firewall Bypass
 
 Employee Mitra features a sophisticated proxy layer to handle external ML model connectivity. 
 
@@ -68,5 +68,5 @@ The system includes a **Keyword Fallback System**. If the corporate firewall (e.
 - Meeting Scheduling
 - Leave/HR Queries
 
-## 📄 License
+##  License
 This project is licensed under the MIT License.
