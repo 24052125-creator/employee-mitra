@@ -5,10 +5,7 @@
 ## 🚀 Features
 
 - **Employee Mitra AI Chat**: Intelligent workplace companion that can answer queries, analyze documents, and interact with enterprise data.
-- **Smart Scheduling**: Integration with a dashboard calendar to manage meetings and stay updated on team events.
 - **Community Chat**: A real-time discussion platform for team collaboration, solution sharing, and knowledge exchange.
-- **PDF Analysis**: Upload and analyze workplace documents (like Annual Reports) directly through the AI interface.
-- **Firewall Resilient**: Built-in fallback mechanisms to ensure service availability even in restricted corporate network environments.
 - **Secure Authentication**: Robust user login and registration system using NextAuth.
 
 ## 🛠️ Technology Stack
